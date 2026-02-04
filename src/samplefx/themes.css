@@ -4,8 +4,6 @@
 
 /* Root background */
 .root {
-     -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-     -fx-font-size: 12pt;
      -fx-background-color: #0a192f;
      -fx-padding: 0;
      -fx-text-fill: #ccd6f6;
@@ -28,7 +26,7 @@
      -fx-text-fill: #ccd6f6;
 }
 
-/* Buttons - cyan/teal accent */
+/* Buttons - cyan/teal accent - NO FONT STYLING */
 .button {
      -fx-background-color: transparent;
      -fx-border-color: #64ffda;
@@ -37,8 +35,6 @@
      -fx-background-radius: 2;
      -fx-padding: 8 20 8 20;
      -fx-text-fill: #64ffda;
-     -fx-font-weight: 600;
-     -fx-font-size: 14px;
      -fx-cursor: hand;
      -fx-effect: dropshadow( gaussian , rgba(100,255,218,0.2), 8, 0.0, 0, 2 );
 }
@@ -189,16 +185,12 @@
 
 .title-label {
      -fx-text-fill: #ccd6f6;
-     -fx-font-size: 13px;
-     -fx-font-weight: 600;
      -fx-padding: 0 10 0 5;
 }
 
 .title-button {
      -fx-background-color: transparent;
      -fx-text-fill: #8892b0;
-     -fx-font-size: 16px;
-     -fx-font-weight: bold;
      -fx-padding: 2 15 2 15;
      -fx-cursor: hand;
      -fx-background-radius: 0;
@@ -221,8 +213,6 @@
 .title-button-close {
      -fx-background-color: transparent;
      -fx-text-fill: #8892b0;
-     -fx-font-size: 16px;
-     -fx-font-weight: bold;
      -fx-padding: 2 15 2 15;
      -fx-cursor: hand;
      -fx-background-radius: 0;

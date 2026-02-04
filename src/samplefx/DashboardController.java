@@ -51,7 +51,7 @@ private boolean isMaximized = false;
 
 @FXML
 private void samplePush() {
-    System.out.println("Borrow clicked");
+    System.out.println("Sample Button clicked");
     
     // Create scale animation
     ScaleTransition scaleTransition = new ScaleTransition(Duration.millis(200), sampleBtn);
@@ -62,20 +62,17 @@ private void samplePush() {
     scaleTransition.setCycleCount(2);
     scaleTransition.setAutoReverse(true);
     
-    // Create rotation animation
-    RotateTransition rotateTransition = new RotateTransition(Duration.millis(200), sampleBtn);
-    rotateTransition.setByAngle(10);
-    rotateTransition.setCycleCount(4);
-    rotateTransition.setAutoReverse(true);
-    
-    // Play animations
+    // Play animation
     scaleTransition.play();
-    rotateTransition.play();
 }   
 
     @Override
     public void initialize(URL location, ResourceBundle resources) {
         // Controller initialized successfully
+        
+        // Disable maximize button
+        maximizeBtn.setDisable(true);
+        maximizeBtn.setOpacity(0.3);
         
         // Make title bar draggable
         titleBar.setOnMousePressed(event -> {
@@ -98,14 +95,7 @@ private void samplePush() {
     
     @FXML
     private void handleMaximize() {
-        Stage stage = (Stage) maximizeBtn.getScene().getWindow();
-        if (isMaximized) {
-            stage.setMaximized(false);
-            isMaximized = false;
-        } else {
-            stage.setMaximized(true);
-            isMaximized = true;
-        }
+        // Disabled - window is not resizable
     }
     
     @FXML

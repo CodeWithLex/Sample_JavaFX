@@ -26,6 +26,7 @@ public class SampleFX extends Application {
             
             primaryStage.initStyle(StageStyle.UNDECORATED);
             primaryStage.setTitle("Dashboard");
+            primaryStage.setResizable(false);
             primaryStage.setScene(scene);
             primaryStage.show();
         } catch (Exception e) {

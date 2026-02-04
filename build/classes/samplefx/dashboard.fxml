@@ -5,22 +5,24 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" styleClass="mainFxmlClass" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="samplefx.DashboardController">
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="samplefx.DashboardController">
     <stylesheets>
         <URL value="@themes.css" />
+        <URL value="@fonts.css" />
     </stylesheets>
    <children>
       <!-- Custom Title Bar -->
       <HBox fx:id="titleBar" alignment="CENTER_LEFT" prefHeight="35.0" prefWidth="600.0" styleClass="title-bar" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
          <children>
-            <Label fx:id="titleLabel" styleClass="title-label" text="Dashboard" maxWidth="Infinity" HBox.hgrow="ALWAYS" />
+            <Label fx:id="titleLabel" maxWidth="Infinity" styleClass="title-label" text="Dashboard" HBox.hgrow="ALWAYS" />
             <Button fx:id="minimizeBtn" mnemonicParsing="false" onAction="#handleMinimize" styleClass="title-button" text="−" />
             <Button fx:id="maximizeBtn" mnemonicParsing="false" onAction="#handleMaximize" styleClass="title-button" text="□" />
             <Button fx:id="closeBtn" mnemonicParsing="false" onAction="#handleClose" styleClass="title-button-close" text="✕" />
          </children>
       </HBox>
       
-      <Button fx:id="sampleBtn" layoutX="216.0" layoutY="217.0" mnemonicParsing="false" onAction="#samplePush" prefHeight="67.0" prefWidth="168.0" text="Button" />
+      <Button fx:id="sampleBtn" layoutX="216.0" layoutY="217.0" mnemonicParsing="false" onAction="#samplePush" prefHeight="67.0" prefWidth="168.0" text="SAMPLE CLICK" />
    </children>
 </AnchorPane>
